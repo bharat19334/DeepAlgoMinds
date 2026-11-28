@@ -134,6 +134,7 @@ This repository contains my solutions, learning progress, and coding practice co
 | [3693-climbing-stairs-ii](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3693-climbing-stairs-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3886-sum-of-sortable-integers](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3886-sum-of-sortable-integers) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Linked List
 |  |
 | ------- |
@@ -312,6 +313,7 @@ This repository contains my solutions, learning progress, and coding practice co
 | [1382-balance-a-binary-search-tree](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1382-balance-a-binary-search-tree) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Union-Find
 |  |
 | ------- |
@@ -374,6 +376,7 @@ This repository contains my solutions, learning progress, and coding practice co
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3886-sum-of-sortable-integers](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3886-sum-of-sortable-integers) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Fermat's Little Theorem
 |  |
 | ------- |
@@ -409,6 +412,7 @@ This repository contains my solutions, learning progress, and coding practice co
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1882-process-tasks-using-servers) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Counting
 |  |
 | ------- |
