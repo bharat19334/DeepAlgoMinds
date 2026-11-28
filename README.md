@@ -134,6 +134,7 @@ This repository contains my solutions, learning progress, and coding practice co
 | [3693-climbing-stairs-ii](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3693-climbing-stairs-ii) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3886-sum-of-sortable-integers](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3886-sum-of-sortable-integers) |
+| [3934-smallest-unique-subarray](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3934-smallest-unique-subarray) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Linked List
 |  |
@@ -152,6 +153,7 @@ This repository contains my solutions, learning progress, and coding practice co
 | [2747-count-zero-request-servers](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2747-count-zero-request-servers) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3934-smallest-unique-subarray](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3934-smallest-unique-subarray) |
 ## Two Pointers
 |  |
 | ------- |
@@ -167,6 +169,7 @@ This repository contains my solutions, learning progress, and coding practice co
 | [0875-koko-eating-bananas](https://github.com/bharat19334/DeepAlgoMinds/tree/master/0875-koko-eating-bananas) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2089-find-target-indices-after-sorting-array) |
+| [3934-smallest-unique-subarray](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3934-smallest-unique-subarray) |
 ## Stack
 |  |
 | ------- |
@@ -461,4 +464,16 @@ This repository contains my solutions, learning progress, and coding practice co
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3411-maximum-subarray-with-equal-products) |
+## Rolling Hash
+|  |
+| ------- |
+| [3934-smallest-unique-subarray](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3934-smallest-unique-subarray) |
+## Suffix Array
+|  |
+| ------- |
+| [3934-smallest-unique-subarray](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3934-smallest-unique-subarray) |
+## Hash Function
+|  |
+| ------- |
+| [3934-smallest-unique-subarray](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3934-smallest-unique-subarray) |
 <!---LeetCode Topics End-->
