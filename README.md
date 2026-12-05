@@ -184,6 +184,7 @@ This repository contains my solutions, learning progress, and coding practice co
 | [0144-binary-tree-preorder-traversal](https://github.com/bharat19334/DeepAlgoMinds/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/bharat19334/DeepAlgoMinds/tree/master/0145-binary-tree-postorder-traversal) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Tree
 |  |
 | ------- |
@@ -375,6 +376,7 @@ This repository contains my solutions, learning progress, and coding practice co
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3884-first-matching-character-from-both-ends) |
 ## Longest Common Subsequence
@@ -441,6 +443,7 @@ This repository contains my solutions, learning progress, and coding practice co
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Ordered Set
 |  |
 | ------- |
