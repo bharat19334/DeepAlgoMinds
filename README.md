@@ -126,6 +126,7 @@ This repository contains my solutions, learning progress, and coding practice co
 | [2089-find-target-indices-after-sorting-array](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2747-count-zero-request-servers) |
@@ -158,6 +159,7 @@ This repository contains my solutions, learning progress, and coding practice co
 | [0268-missing-number](https://github.com/bharat19334/DeepAlgoMinds/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/bharat19334/DeepAlgoMinds/tree/master/0389-find-the-difference) |
 | [1357-apply-discount-every-n-orders](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1357-apply-discount-every-n-orders) |
+| [2295-replace-elements-in-an-array](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2747-count-zero-request-servers) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -449,6 +451,7 @@ This repository contains my solutions, learning progress, and coding practice co
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Ordered Set
