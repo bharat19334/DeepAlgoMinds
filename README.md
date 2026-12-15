@@ -124,6 +124,7 @@ This repository contains my solutions, learning progress, and coding practice co
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1882-process-tasks-using-servers) |
+| [1992-find-all-groups-of-farmland](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1992-find-all-groups-of-farmland) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2256-minimum-average-difference) |
@@ -250,6 +251,7 @@ This repository contains my solutions, learning progress, and coding practice co
 | [1254-number-of-closed-islands](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1267-count-servers-that-communicate) |
 | [1382-balance-a-binary-search-tree](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1382-balance-a-binary-search-tree) |
+| [1992-find-all-groups-of-farmland](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Binary Tree
@@ -298,6 +300,7 @@ This repository contains my solutions, learning progress, and coding practice co
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Lifting
 |  |
 | ------- |
@@ -360,6 +363,7 @@ This repository contains my solutions, learning progress, and coding practice co
 | [1091-shortest-path-in-binary-matrix](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1254-number-of-closed-islands](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1254-number-of-closed-islands) |
 | [1267-count-servers-that-communicate](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1267-count-servers-that-communicate) |
+| [1992-find-all-groups-of-farmland](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1992-find-all-groups-of-farmland) |
 | [3665-twisted-mirror-path-count](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3665-twisted-mirror-path-count) |
 ## Graph Theory
 |  |
