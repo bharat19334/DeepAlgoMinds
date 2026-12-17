@@ -106,6 +106,7 @@ This repository contains my solutions, learning progress, and coding practice co
 | [0130-surrounded-regions](https://github.com/bharat19334/DeepAlgoMinds/tree/master/0130-surrounded-regions) |
 | [0136-single-number](https://github.com/bharat19334/DeepAlgoMinds/tree/master/0136-single-number) |
 | [0162-find-peak-element](https://github.com/bharat19334/DeepAlgoMinds/tree/master/0162-find-peak-element) |
+| [0169-majority-element](https://github.com/bharat19334/DeepAlgoMinds/tree/master/0169-majority-element) |
 | [0198-house-robber](https://github.com/bharat19334/DeepAlgoMinds/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/bharat19334/DeepAlgoMinds/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/bharat19334/DeepAlgoMinds/tree/master/0213-house-robber-ii) |
@@ -161,6 +162,7 @@ This repository contains my solutions, learning progress, and coding practice co
 |  |
 | ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/bharat19334/DeepAlgoMinds/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/bharat19334/DeepAlgoMinds/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/bharat19334/DeepAlgoMinds/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/bharat19334/DeepAlgoMinds/tree/master/0389-find-the-difference) |
 | [1357-apply-discount-every-n-orders](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1357-apply-discount-every-n-orders) |
@@ -331,6 +333,7 @@ This repository contains my solutions, learning progress, and coding practice co
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/bharat19334/DeepAlgoMinds/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/bharat19334/DeepAlgoMinds/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/bharat19334/DeepAlgoMinds/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/bharat19334/DeepAlgoMinds/tree/master/0191-number-of-1-bits) |
 | [1382-balance-a-binary-search-tree](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1382-balance-a-binary-search-tree) |
@@ -407,6 +410,7 @@ This repository contains my solutions, learning progress, and coding practice co
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/bharat19334/DeepAlgoMinds/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/bharat19334/DeepAlgoMinds/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/bharat19334/DeepAlgoMinds/tree/master/0389-find-the-difference) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/bharat19334/DeepAlgoMinds/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -458,6 +462,7 @@ This repository contains my solutions, learning progress, and coding practice co
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/bharat19334/DeepAlgoMinds/tree/master/0169-majority-element) |
 | [1267-count-servers-that-communicate](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1267-count-servers-that-communicate) |
 ## Simulation
 |  |
@@ -560,4 +565,8 @@ This repository contains my solutions, learning progress, and coding practice co
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2301-match-substring-after-replacement) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/bharat19334/DeepAlgoMinds/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
