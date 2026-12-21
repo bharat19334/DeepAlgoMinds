@@ -75,6 +75,7 @@ This repository contains my solutions, learning progress, and coding practice co
 | [1143-longest-common-subsequence](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1143-longest-common-subsequence) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3665-twisted-mirror-path-count](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3665-twisted-mirror-path-count) |
@@ -396,6 +397,7 @@ This repository contains my solutions, learning progress, and coding practice co
 | [0516-longest-palindromic-subsequence](https://github.com/bharat19334/DeepAlgoMinds/tree/master/0516-longest-palindromic-subsequence) |
 | [1143-longest-common-subsequence](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1143-longest-common-subsequence) |
 | [1844-replace-all-digits-with-characters](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1844-replace-all-digits-with-characters) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2301-match-substring-after-replacement) |
