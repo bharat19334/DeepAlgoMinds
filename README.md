@@ -1,92 +1,304 @@
 # ⚡ DeepAlgoMinds
 
-\<h1 align="center">🧠 DEEP ALGO MINDS\</h1>
+<div align="center">
 
-\<h3 align="center">   Master Data Structures & Algorithms Through Consistent Practice \</h3>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=38&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&height=70&lines=DEEP+ALGO+MINDS;THINK+%E2%86%92+SOLVE+%E2%86%92+OPTIMIZE;BEYOND+JUST+CODING." alt="DeepAlgoMinds" />
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Think+Deeply.+Code+Efficiently.;Solving+Problems+Every+Day.;Building+Strong+Problem+Solving+Skills.;One+Problem+at+a+Time](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Think+Deeply.+Code+Efficiently.;Solving+Problems+Every+Day.;Building+Strong+Problem+Solving+Skills.;One+Problem+at+a+Time)." alt="Typing SVG" /> \</p>
+### Engineering Better Thinking, One Algorithm at a Time.
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Focus-Data%20Structures%20%26%20Algorithms-blue?style=for-the-badge](https://img.shields.io/badge/Focus-Data%20Structures%20%26%20Algorithms-blue?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Language-Python-yellow?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Language-Python-yellow?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Platform-LeetCode-orange?style=for-the-badge&logo=leetcode&logoColor=white](https://img.shields.io/badge/Platform-LeetCode-orange?style=for-the-badge\&logo=leetcode\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Status-Active-success?style=for-the-badge](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)" /> \</p>
+<p>
+  <img src="https://img.shields.io/badge/DOMAIN-Data%20Structures%20%26%20Algorithms-0EA5E9?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LANGUAGE-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/PLATFORM-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+  <img src="https://img.shields.io/badge/STATUS-Actively%20Learning-22C55E?style=for-the-badge" />
+</p>
 
----
+<br/>
 
-## 🚀 About This Repository
+[Explore Repository](https://github.com/bharat19334/DeepAlgoMinds) • [LeetCode](https://leetcode.com/) • [Connect on GitHub](https://github.com/bharat19334)
 
-**DeepAlgoMinds** is my personal Data Structures and Algorithms practice repository, where I regularly solve, document, and organize coding problems to strengthen my problem-solving abilities and algorithmic thinking.
-
-This repository represents my journey of understanding algorithms, exploring different approaches, optimizing solutions, and writing efficient code.
-
-The goal is not just to solve problems but to understand the logic behind every solution.
-
-## 🎯 Objectives
-
-- Strengthen Data Structures and Algorithms fundamentals.
-- Develop logical and analytical thinking.
-- Practice coding problems consistently.
-- Understand brute-force and optimized approaches.
-- Improve time and space complexity analysis.
-- Prepare for technical interviews and coding assessments.
-- Build consistency through daily problem-solving.
-
-## 📚 Topics Covered
-
-| Topic               | Focus Areas                        |
-| ------------------- | ---------------------------------- |
-| Arrays & Strings    | Traversal, Prefix Sum, Hashing     |
-| Two Pointers        | Pair Problems, In-place Operations |
-| Sliding Window      | Fixed and Variable Windows         |
-| Hashing             | Dictionaries, Sets, Frequency      |
-| Stack & Queue       | Monotonic Stack, Deque             |
-| Linked List         | Reversal, Fast & Slow Pointers     |
-| Binary Search       | Search Space Optimization          |
-| Recursion           | Backtracking, Subproblems          |
-| Trees               | Traversals, BST, Binary Trees      |
-| Graphs              | BFS, DFS, Shortest Paths           |
-| Dynamic Programming | Memoization, Tabulation            |
-| Greedy Algorithms   | Optimization Strategies            |
-| Heap                | Priority Queue, Top K Problems     |
-| Bit Manipulation    | XOR, Bitwise Operations            |
-
-## 💻 Problem-Solving Approach
-
-Every problem is an opportunity to improve the way I think and write code.
-
-My approach:
-
-1. Understand the problem statement.
-2. Identify the pattern and constraints.
-3. Develop a simple approach.
-4. Optimize the solution.
-5. Analyze time and space complexity.
-6. Implement clean and efficient code.
-
-## 🛠️ Tech Stack
-
-- **Language:** Python
-- **Practice Platform:** LeetCode
-- **Version Control:** Git & GitHub
-- **IDE:** VS Code
-
-## 📈 My Learning Philosophy
-
-> Consistency beats intensity. Understanding beats memorization.
-
-I believe that becoming a better programmer requires patience, practice, curiosity, and continuous improvement.
-
-Every problem solved adds another piece to the foundation of strong algorithmic thinking.
-
-## 🌱 The Journey
-
-This repository will continue evolving as I explore new concepts, solve challenging problems, and improve my coding skills.
-
-**Think Deep. Code Smart. Grow Every Day.**
+</div>
 
 ---
 
-\<p align="center">
-&#x20; \<b>⭐ If you find this repository useful, consider giving it a star!\</b>
-\</p>
+## ◈ THE MISSION
 
-\<p align="center">
-&#x20; Made with ❤️ and Python
-\</p>
+**DeepAlgoMinds** is a dedicated space for exploring Data Structures and Algorithms through consistent problem-solving, logical reasoning, and algorithmic optimization.
+
+This repository documents my journey of solving coding challenges, understanding algorithmic patterns, exploring different approaches, and transforming complex problems into efficient solutions.
+
+It is not just about finding an answer that works. It is about understanding **why it works, how it works, and how it can be improved.**
+
+> Think beyond the problem. Understand the pattern. Master the logic.
+
+---
+
+## ◈ WHAT YOU WILL FIND HERE
+
+| Area | Description |
+|:---|:---|
+| Problem Solving | Coding challenges and their solutions |
+| Algorithm Design | Different approaches to solving problems |
+| Optimization | Improving time and space complexity |
+| Pattern Recognition | Identifying reusable algorithmic techniques |
+| Consistent Practice | Continuous learning through coding |
+
+---
+
+## ◈ ALGORITHMIC KNOWLEDGE BASE
+
+A growing collection of problems organized around important DSA concepts.
+
+<details>
+<summary><b>01. Arrays & Strings</b></summary>
+
+- Array Traversal
+- Prefix Sum
+- Kadane's Algorithm
+- String Manipulation
+- Frequency Counting
+- Subarrays and Subsequences
+
+</details>
+
+<details>
+<summary><b>02. Two Pointers & Sliding Window</b></summary>
+
+- Opposite Direction Pointers
+- Fast and Slow Pointers
+- Fixed Size Window
+- Variable Size Window
+- Longest and Shortest Subarray Problems
+
+</details>
+
+<details>
+<summary><b>03. Hashing</b></summary>
+
+- Hash Maps
+- Hash Sets
+- Frequency Maps
+- Duplicate Detection
+- Lookup Optimization
+
+</details>
+
+<details>
+<summary><b>04. Stack & Queue</b></summary>
+
+- Monotonic Stack
+- Monotonic Queue
+- Next Greater Element
+- Parentheses Problems
+- Expression Evaluation
+
+</details>
+
+<details>
+<summary><b>05. Linked Lists</b></summary>
+
+- Reversal
+- Fast and Slow Pointers
+- Cycle Detection
+- Merging Linked Lists
+- Node Manipulation
+
+</details>
+
+<details>
+<summary><b>06. Binary Search</b></summary>
+
+- Standard Binary Search
+- Search in Rotated Arrays
+- Binary Search on Answer
+- Lower and Upper Bound
+
+</details>
+
+<details>
+<summary><b>07. Recursion & Backtracking</b></summary>
+
+- Recursive Thinking
+- Subsets
+- Permutations
+- Combinations
+- Constraint-Based Search
+
+</details>
+
+<details>
+<summary><b>08. Trees & Binary Search Trees</b></summary>
+
+- Tree Traversals
+- DFS and BFS
+- Binary Search Trees
+- Tree Construction
+- Lowest Common Ancestor
+
+</details>
+
+<details>
+<summary><b>09. Graph Algorithms</b></summary>
+
+- Graph Representation
+- BFS and DFS
+- Connected Components
+- Topological Sorting
+- Shortest Path Algorithms
+
+</details>
+
+<details>
+<summary><b>10. Dynamic Programming</b></summary>
+
+- Memoization
+- Tabulation
+- 1D and 2D DP
+- Knapsack Patterns
+- Longest Common Subsequence
+- State Optimization
+
+</details>
+
+<details>
+<summary><b>11. Greedy Algorithms</b></summary>
+
+- Activity Selection
+- Interval Problems
+- Optimal Decisions
+- Scheduling Problems
+
+</details>
+
+<details>
+<summary><b>12. Heap & Priority Queue</b></summary>
+
+- Min Heap and Max Heap
+- Top K Elements
+- Kth Largest and Smallest
+- Heap-Based Optimization
+
+</details>
+
+<details>
+<summary><b>13. Bit Manipulation</b></summary>
+
+- Bitwise Operators
+- XOR Properties
+- Set and Unset Bits
+- Bitmasking
+
+</details>
+
+---
+
+## ◈ MY PROBLEM-SOLVING FRAMEWORK
+
+Every problem follows a thought process, not just a coding process.
+
+<div align="center">
+
+| PHASE | APPROACH |
+|:---:|:---|
+| 01 | UNDERSTAND — Break down the problem |
+| 02 | ANALYZE — Identify constraints and patterns |
+| 03 | DESIGN — Develop a logical approach |
+| 04 | OPTIMIZE — Improve efficiency |
+| 05 | IMPLEMENT — Write clean Python code |
+| 06 | EVALUATE — Analyze complexity and edge cases |
+
+</div>
+
+---
+
+## ◈ TECHNOLOGY & TOOLS
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark" alt="Technologies" />
+
+<br/><br/>
+
+**Primary Language:** Python
+
+**Practice Platform:** LeetCode
+
+**Version Control:** Git & GitHub
+
+**Development Environment:** Visual Studio Code
+
+</div>
+
+---
+
+## ◈ GITHUB ACTIVITY
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=bharat19334&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" height="165" alt="GitHub Stats"/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=bharat19334&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=bharat19334&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Contribution Graph"/>
+
+</div>
+
+---
+
+## ◈ THE PHILOSOPHY
+
+<div align="center">
+
+### "Don't memorize solutions. Understand the thinking behind them."
+
+<br/>
+
+**Consistency builds discipline.**
+
+**Logic builds understanding.**
+
+**Optimization builds mastery.**
+
+<br/>
+
+Every problem is a new opportunity to think differently, discover patterns, and become a better problem solver.
+
+</div>
+
+---
+
+## ◈ WHAT'S NEXT?
+
+This repository is an evolving collection of my algorithmic learning journey.
+
+New problems, new patterns, better approaches, and more optimized solutions will continue to become part of DeepAlgoMinds.
+
+The objective is simple: build strong fundamentals, develop deeper analytical thinking, and become a more effective problem solver.
+
+<br/>
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=THINK+DEEPER.;CODE+SMARTER.;SOLVE+BETTER.;KEEP+EVOLVING." alt="Closing Animation"/>
+
+<br/><br/>
+
+**━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━**
+
+### DEEP ALGO MINDS
+
+*Where logic meets consistency.*
+
+<br/>
+
+<a href="https://github.com/bharat19334/DeepAlgoMinds">
+  <img src="https://img.shields.io/badge/STAR%20THIS%20REPOSITORY-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Star Repository"/>
+</a>
+
+<br/><br/>
+
+<sub>Built with Python, curiosity, and a passion for problem solving.</sub>
+
+</div>
