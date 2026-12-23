@@ -1,5 +1,3 @@
-# ⚡ DeepAlgoMinds
-
 \<div align="center">
 
 \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=38&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&height=70&lines=DEEP+ALGO+MINDS;THINK+%E2%86%92+SOLVE+%E2%86%92+OPTIMIZE;BEYOND+JUST+CODING](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=800\&size=38\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=750\&height=70\&lines=DEEP+ALGO+MINDS;THINK+%E2%86%92+SOLVE+%E2%86%92+OPTIMIZE;BEYOND+JUST+CODING)." alt="DeepAlgoMinds" />
