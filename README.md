@@ -1,23 +1,23 @@
-\<div align="center">
+<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=38&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&height=70&lines=DEEP+ALGO+MINDS;THINK+%E2%86%92+SOLVE+%E2%86%92+OPTIMIZE;BEYOND+JUST+CODING](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=800\&size=38\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=750\&height=70\&lines=DEEP+ALGO+MINDS;THINK+%E2%86%92+SOLVE+%E2%86%92+OPTIMIZE;BEYOND+JUST+CODING)." alt="DeepAlgoMinds" />
+<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=38&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&height=70&lines=DEEP+ALGO+MINDS;THINK+%E2%86%92+SOLVE+%E2%86%92+OPTIMIZE;BEYOND+JUST+CODING](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=800\&size=38\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=750\&height=70\&lines=DEEP+ALGO+MINDS;THINK+%E2%86%92+SOLVE+%E2%86%92+OPTIMIZE;BEYOND+JUST+CODING)." alt="DeepAlgoMinds" />
 
 ### Engineering Better Thinking, One Algorithm at a Time.
 
-\<p>
+<p>
 &#x20; \<img src="[https://img.shields.io/badge/DOMAIN-Data%20Structures%20%26%20Algorithms-0EA5E9?style=for-the-badge](https://img.shields.io/badge/DOMAIN-Data%20Structures%20%26%20Algorithms-0EA5E9?style=for-the-badge)" />
 &#x20; \<img src="[https://img.shields.io/badge/LANGUAGE-Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/LANGUAGE-Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
 &#x20; \<img src="[https://img.shields.io/badge/PLATFORM-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/PLATFORM-LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />
 &#x20; \<img src="[https://img.shields.io/badge/STATUS-Actively%20Learning-22C55E?style=for-the-badge](https://img.shields.io/badge/STATUS-Actively%20Learning-22C55E?style=for-the-badge)" />
-\</p>
+</p>
 
-\<br/>
+<br/>
 
-\<a href="[https://github.com/bharat19334/DeepAlgoMinds](https://github.com/bharat19334/DeepAlgoMinds)">Explore Repository\</a> •
-\<a href="[https://leetcode.com/](https://leetcode.com/)">LeetCode\</a> •
-\<a href="[https://github.com/bharat19334](https://github.com/bharat19334)">GitHub Profile\</a>
+<a href="[https://github.com/bharat19334/DeepAlgoMinds](https://github.com/bharat19334/DeepAlgoMinds)">Explore Repository\</a> •
+<a href="[https://leetcode.com/](https://leetcode.com/)">LeetCode\</a> •
+<a href="[https://github.com/bharat19334](https://github.com/bharat19334)">GitHub Profile\</a>
 
-\</div>
+</div>
 
 ---
 
