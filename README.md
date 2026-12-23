@@ -1,21 +1,24 @@
+
+# ⚡ DeepAlgoMinds
+
 <div align="center">
 
-<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=38&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&height=70&lines=DEEP+ALGO+MINDS;THINK+%E2%86%92+SOLVE+%E2%86%92+OPTIMIZE;BEYOND+JUST+CODING](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=800\&size=38\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=750\&height=70\&lines=DEEP+ALGO+MINDS;THINK+%E2%86%92+SOLVE+%E2%86%92+OPTIMIZE;BEYOND+JUST+CODING)." alt="DeepAlgoMinds" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=38&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&height=70&lines=DEEP+ALGO+MINDS;THINK+%E2%86%92+SOLVE+%E2%86%92+OPTIMIZE;BEYOND+JUST+CODING" alt="DeepAlgoMinds" />
 
 ### Engineering Better Thinking, One Algorithm at a Time.
 
 <p>
-&#x20; \<img src="[https://img.shields.io/badge/DOMAIN-Data%20Structures%20%26%20Algorithms-0EA5E9?style=for-the-badge](https://img.shields.io/badge/DOMAIN-Data%20Structures%20%26%20Algorithms-0EA5E9?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/LANGUAGE-Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/LANGUAGE-Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/PLATFORM-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/PLATFORM-LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/STATUS-Actively%20Learning-22C55E?style=for-the-badge](https://img.shields.io/badge/STATUS-Actively%20Learning-22C55E?style=for-the-badge)" />
+<img src="https://img.shields.io/badge/DOMAIN-DSA-0EA5E9?style=for-the-badge" />
+<img src="https://img.shields.io/badge/LANGUAGE-Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/PLATFORM-LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
+<img src="https://img.shields.io/badge/STATUS-Actively_Learning-22C55E?style=for-the-badge" />
 </p>
 
 <br/>
 
-<a href="[https://github.com/bharat19334/DeepAlgoMinds](https://github.com/bharat19334/DeepAlgoMinds)">Explore Repository\</a> •
-<a href="[https://leetcode.com/](https://leetcode.com/)">LeetCode\</a> •
-<a href="[https://github.com/bharat19334](https://github.com/bharat19334)">GitHub Profile\</a>
+<a href="https://github.com/bharat19334/DeepAlgoMinds">Explore Repository</a> •
+<a href="https://leetcode.com/">LeetCode</a> •
+<a href="https://github.com/bharat19334">GitHub Profile</a>
 
 </div>
 
@@ -35,13 +38,13 @@ It is not just about finding an answer that works. It is about understanding **w
 
 ## ◈ WHAT YOU WILL FIND HERE
 
-| Area                | Description                                 |
-| :------------------ | :------------------------------------------ |
-| Problem Solving     | Coding challenges and their solutions       |
-| Algorithm Design    | Different approaches to solving problems    |
-| Optimization        | Improving time and space complexity         |
+| Area | Description |
+|:---|:---|
+| Problem Solving | Coding challenges and their solutions |
+| Algorithm Design | Different approaches to solving problems |
+| Optimization | Improving time and space complexity |
 | Pattern Recognition | Identifying reusable algorithmic techniques |
-| Consistent Practice | Continuous learning through coding          |
+| Consistent Practice | Continuous learning through coding |
 
 ---
 
@@ -49,8 +52,8 @@ It is not just about finding an answer that works. It is about understanding **w
 
 A growing collection of problems organized around important DSA concepts.
 
-\<details>
-\<summary>\<b>01. Arrays & Strings\</b>\</summary>
+<details>
+<summary><b>01. Arrays & Strings</b></summary>
 
 - Array Traversal
 - Prefix Sum
@@ -59,10 +62,10 @@ A growing collection of problems organized around important DSA concepts.
 - Frequency Counting
 - Subarrays and Subsequences
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<b>02. Two Pointers & Sliding Window\</b>\</summary>
+<details>
+<summary><b>02. Two Pointers & Sliding Window</b></summary>
 
 - Opposite Direction Pointers
 - Fast and Slow Pointers
@@ -70,10 +73,10 @@ A growing collection of problems organized around important DSA concepts.
 - Variable Size Window
 - Longest and Shortest Subarray Problems
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<b>03. Hashing\</b>\</summary>
+<details>
+<summary><b>03. Hashing</b></summary>
 
 - Hash Maps
 - Hash Sets
@@ -81,10 +84,10 @@ A growing collection of problems organized around important DSA concepts.
 - Duplicate Detection
 - Lookup Optimization
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<b>04. Stack & Queue\</b>\</summary>
+<details>
+<summary><b>04. Stack & Queue</b></summary>
 
 - Monotonic Stack
 - Monotonic Queue
@@ -92,9 +95,10 @@ A growing collection of problems organized around important DSA concepts.
 - Parentheses Problems
 - Expression Evaluation
 
-\</details>
+</details>
 
-\<details> \<summary>\<b>05. Linked Lists\</b>\</summary>
+<details>
+<summary><b>05. Linked Lists</b></summary>
 
 - Reversal
 - Fast and Slow Pointers
@@ -102,19 +106,20 @@ A growing collection of problems organized around important DSA concepts.
 - Merging Linked Lists
 - Node Manipulation
 
-\</details>
+</details>
 
-\<details> \<summary>\<b>06. Binary Search\</b>\</summary>
+<details>
+<summary><b>06. Binary Search</b></summary>
 
 - Standard Binary Search
 - Search in Rotated Arrays
 - Binary Search on Answer
 - Lower and Upper Bound
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<b>07. Recursion & Backtracking\</b>\</summary>
+<details>
+<summary><b>07. Recursion & Backtracking</b></summary>
 
 - Recursive Thinking
 - Subsets
@@ -122,9 +127,10 @@ A growing collection of problems organized around important DSA concepts.
 - Combinations
 - Constraint-Based Search
 
-\</details>
+</details>
 
-\<details> \<summary>\<b>08. Trees & Binary Search Trees\</b>\</summary>
+<details>
+<summary><b>08. Trees & Binary Search Trees</b></summary>
 
 - Tree Traversals
 - DFS and BFS
@@ -132,10 +138,10 @@ A growing collection of problems organized around important DSA concepts.
 - Tree Construction
 - Lowest Common Ancestor
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<b>09. Graph Algorithms\</b>\</summary>
+<details>
+<summary><b>09. Graph Algorithms</b></summary>
 
 - Graph Representation
 - BFS and DFS
@@ -143,10 +149,10 @@ A growing collection of problems organized around important DSA concepts.
 - Topological Sorting
 - Shortest Path Algorithms
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<b>10. Dynamic Programming\</b>\</summary>
+<details>
+<summary><b>10. Dynamic Programming</b></summary>
 
 - Memoization
 - Tabulation
@@ -155,37 +161,37 @@ A growing collection of problems organized around important DSA concepts.
 - Longest Common Subsequence
 - State Optimization
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<b>11. Greedy Algorithms\</b>\</summary>
+<details>
+<summary><b>11. Greedy Algorithms</b></summary>
 
 - Activity Selection
 - Interval Problems
 - Optimal Decisions
 - Scheduling Problems
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<b>12. Heap & Priority Queue\</b>\</summary>
+<details>
+<summary><b>12. Heap & Priority Queue</b></summary>
 
 - Min Heap and Max Heap
 - Top K Elements
 - Kth Largest and Smallest
 - Heap-Based Optimization
 
-\</details>
+</details>
 
-\<details>
-\<summary>\<b>13. Bit Manipulation\</b>\</summary>
+<details>
+<summary><b>13. Bit Manipulation</b></summary>
 
 - Bitwise Operators
 - XOR Properties
 - Set and Unset Bits
 - Bitmasking
 
-\</details>
+</details>
 
 ---
 
@@ -193,28 +199,28 @@ A growing collection of problems organized around important DSA concepts.
 
 Every problem follows a thought process, not just a coding process.
 
-\<div align="center">
+<div align="center">
 
-| PHASE | APPROACH                                     |
-| :---: | :------------------------------------------- |
-|   01  | UNDERSTAND — Break down the problem          |
-|   02  | ANALYZE — Identify constraints and patterns  |
-|   03  | DESIGN — Develop a logical approach          |
-|   04  | OPTIMIZE — Improve efficiency                |
-|   05  | IMPLEMENT — Write clean Python code          |
-|   06  | EVALUATE — Analyze complexity and edge cases |
+| PHASE | APPROACH |
+|:---:|:---|
+| 01 | UNDERSTAND — Break down the problem |
+| 02 | ANALYZE — Identify constraints and patterns |
+| 03 | DESIGN — Develop a logical approach |
+| 04 | OPTIMIZE — Improve efficiency |
+| 05 | IMPLEMENT — Write clean Python code |
+| 06 | EVALUATE — Analyze complexity and edge cases |
 
-\</div>
+</div>
 
 ---
 
 ## ◈ TECHNOLOGY & TOOLS
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=python,git,github,vscode\&theme=dark)" alt="Technologies" />
+<img src="https://skillicons.dev/icons?i=python,git,github,vscode&theme=dark" alt="Technologies" />
 
-\<br/>\<br/>
+<br/><br/>
 
 **Primary Language:** Python
 
@@ -224,17 +230,17 @@ Every problem follows a thought process, not just a coding process.
 
 **Development Environment:** Visual Studio Code
 
-\</div>
+</div>
 
 ---
 
 ## ◈ THE PHILOSOPHY
 
-\<div align="center">
+<div align="center">
 
 ### "Don't memorize solutions. Understand the thinking behind them."
 
-\<br/>
+<br/>
 
 **Consistency builds discipline.**
 
@@ -242,11 +248,11 @@ Every problem follows a thought process, not just a coding process.
 
 **Optimization builds mastery.**
 
-\<br/>
+<br/>
 
 Every problem is a new opportunity to think differently, discover patterns, and become a better problem solver.
 
-\</div>
+</div>
 
 ---
 
@@ -258,13 +264,13 @@ New problems, new patterns, better approaches, and more optimized solutions will
 
 The objective is simple: build strong fundamentals, develop deeper analytical thinking, and become a more effective problem solver.
 
-\<br/>
+<br/>
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=THINK+DEEPER.;CODE+SMARTER.;SOLVE+BETTER.;KEEP+EVOLVING](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=700\&size=23\&pause=1200\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=THINK+DEEPER.;CODE+SMARTER.;SOLVE+BETTER.;KEEP+EVOLVING)." alt="Closing Animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=23&pause=1200&color=38BDF8&center=true&vCenter=true&width=650&lines=THINK+DEEPER.;CODE+SMARTER.;SOLVE+BETTER.;KEEP+EVOLVING." alt="Closing Animation"/>
 
-\<br/>\<br/>
+<br/><br/>
 
 **━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━**
 
@@ -272,14 +278,14 @@ The objective is simple: build strong fundamentals, develop deeper analytical th
 
 *Where logic meets consistency.*
 
-\<br/>
+<br/>
 
-\<a href="[https://github.com/bharat19334/DeepAlgoMinds](https://github.com/bharat19334/DeepAlgoMinds)">
-&#x20; \<img src="[https://img.shields.io/badge/STAR%20THIS%20REPOSITORY-161B22?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/STAR%20THIS%20REPOSITORY-161B22?style=for-the-badge\&logo=github\&logoColor=white)" alt="Star Repository"/>
-\</a>
+<a href="https://github.com/bharat19334/DeepAlgoMinds">
+<img src="https://img.shields.io/badge/STAR_THIS_REPOSITORY-161B22?style=for-the-badge&logo=github&logoColor=white" alt="Star Repository"/>
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<sub>Built with Python, curiosity, and a passion for problem solving.\</sub>
+<sub>Built with Python, curiosity, and a passion for problem solving.</sub>
 
-\</div>
+</div>
