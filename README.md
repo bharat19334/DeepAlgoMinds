@@ -286,3 +286,15 @@ The objective is simple: build strong fundamentals, develop deeper analytical th
 <sub>Built with Python, curiosity, and a passion for problem solving.</sub>
 
 </div>
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Math
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/bharat19334/DeepAlgoMinds/tree/master/0319-bulb-switcher) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/bharat19334/DeepAlgoMinds/tree/master/0319-bulb-switcher) |
+<!---LeetCode Topics End-->
