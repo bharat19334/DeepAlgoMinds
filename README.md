@@ -310,4 +310,20 @@ The objective is simple: build strong fundamentals, develop deeper analytical th
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/bharat19334/DeepAlgoMinds/tree/master/0672-bulb-switcher-ii) |
+## Array
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2053-kth-distinct-string-in-an-array) |
+## Hash Table
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2053-kth-distinct-string-in-an-array) |
+## String
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2053-kth-distinct-string-in-an-array) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
