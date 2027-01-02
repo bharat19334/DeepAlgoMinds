@@ -313,6 +313,7 @@ The objective is simple: build strong fundamentals, develop deeper analytical th
 ## Array
 |  |
 | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Hash Table
 |  |
@@ -321,9 +322,14 @@ The objective is simple: build strong fundamentals, develop deeper analytical th
 ## String
 |  |
 | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Counting
 |  |
 | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2053-kth-distinct-string-in-an-array) |
+## Two Pointers
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 <!---LeetCode Topics End-->
