@@ -337,4 +337,8 @@ The objective is simple: build strong fundamentals, develop deeper analytical th
 |  |
 | ------- |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3964-minimum-lights-to-illuminate-a-road) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
