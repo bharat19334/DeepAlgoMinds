@@ -319,10 +319,12 @@ The objective is simple: build strong fundamentals, develop deeper analytical th
 ## Hash Table
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2053-kth-distinct-string-in-an-array) |
 ## String
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1796-second-largest-digit-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Counting
