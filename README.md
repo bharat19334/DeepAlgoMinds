@@ -315,6 +315,7 @@ The objective is simple: build strong fundamentals, develop deeper analytical th
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/bharat19334/DeepAlgoMinds/tree/master/2053-kth-distinct-string-in-an-array) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -332,4 +333,8 @@ The objective is simple: build strong fundamentals, develop deeper analytical th
 |  |
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/bharat19334/DeepAlgoMinds/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/bharat19334/DeepAlgoMinds/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
